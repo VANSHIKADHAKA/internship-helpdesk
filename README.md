@@ -1,5 +1,5 @@
 # Internship Student Help Desk
-Digital Grievance Redressal System for internship students. A student project inspired by the MPOnline Internship Program, not an official portal. BRD: [docs/BRD.md](docs/BRD.md)
+Digital Grievance Redressal System for internship students. BRD: [docs/BRD.md](docs/BRD.md)
 
 Optional header logo: put an approved image at `frontend/public/logo.png`.
 

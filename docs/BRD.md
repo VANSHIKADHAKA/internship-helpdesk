@@ -3,7 +3,7 @@ title: "Business Requirements Document: Internship Student Help Desk"
 ---
 
 ## 1. Problem
-Internship students need one place to report problems (login, fees, session links, attendance, mentoring, certificates) and see progress. This is a student project inspired by the MPOnline Internship Program, not an official system.
+Internship students need one place to report problems (login, fees, session links, attendance, mentoring, certificates) and see progress.
 
 ## 2. Objectives
 - Let students raise tickets with or without an account.
@@ -12,7 +12,7 @@ Internship students need one place to report problems (login, fees, session link
 
 ## 3. Scope
 In: web portal, REST API, tracking, student reply, admin dashboard, FAQs, rule-based priority.
-Out: email/SMS alerts, file uploads, multiple admin roles, integration with MPOnline systems, trained ML model.
+Out: email/SMS alerts, file uploads, multiple admin roles, integration with external systems, trained ML model.
 
 ## 4. Users
 - Student: quick filing and visible progress.
